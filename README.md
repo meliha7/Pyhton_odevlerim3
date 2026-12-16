@@ -1,0 +1,1 @@
+# Pyhton_odevlerim3
